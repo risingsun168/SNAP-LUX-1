@@ -1,0 +1,8 @@
+{
+  "name": "SNAP LUX Studio",
+  "description": "SNAP LUX Studio - บริการถ่ายรูปด่วน โปรไฟล์ อีเว้นท์ ป้ายไวนิล อัดรูปพร้อมกรอบ นามบัตร และสติกเกอร์ไดคัท คุณภาพระดับพรีเมียม",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
